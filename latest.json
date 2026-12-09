@@ -1,0 +1,21 @@
+{
+  "version": "0.8.0",
+  "file": "FabLabsLaser.exe",
+  "sha256": "4ac93160bd1116b0398aa4be937de009f7be9e996fc70fe4becb34c3f2bb89ec",
+  "size": 46124075,
+  "date": "2026-12-09",
+  "notes": "- Compatibile con altri laser GRBL: Sculpfun S9/S10/S30, Atomstack, Ortur Laser Master 3, Creality Falcon, xTool D1 Pro, Two Trees TTS-55 e «Altro laser GRBL»\n- Riconosce il modello quando il laser lo comunica, altrimenti lo scegli tu in Impostazioni macchina\n- Collegamento in Wi-Fi/rete per i laser che lo supportano (grblHAL, FluidNC, Ortur LM3…)\n- Homing per i laser con finecorsa: la testa va nell'angolo di riferimento e il piano viene calcolato da lì\n- Materiali adattati alla potenza del tuo laser come punto di partenza\n- Android: supporto anche per i chip USB CP2102 e FTDI\n- Velocità della porta USB selezionabile",
+  "files": [
+    "FabLabsLaser-Setup.exe",
+    "FabLabsLaser-mac-arm64.dmg",
+    "FabLabsLaser-mac-x64.dmg",
+    "FabLabsLaser-x86_64.AppImage",
+    "FabLabsLaser.apk",
+    "FabLabsLaser.exe",
+    "fablabs-laser_0.8.0_amd64.deb"
+  ],
+  "android": {
+    "version": "0.8.0",
+    "file": "FabLabsLaser.apk"
+  }
+}
